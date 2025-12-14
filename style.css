@@ -1,0 +1,120 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page Transition */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #f0f4f8, #e0ebf8);
+    color: #333;
+    animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Titles */
+.page-title {
+    text-align: center;
+    margin: 30px 0 20px;
+    font-size: 24px;
+}
+
+/* Cards */
+.card, .login-box, .form-box, .status-box, .menu {
+    background: white;
+    padding: 25px;
+    width: 400px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    animation: fadeIn 0.6s ease-in;
+}
+
+/* Inputs */
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button, .btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover, .btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.02);
+}
+
+/* Dashboard Menu */
+.menu a {
+    display: block;
+    padding: 15px;
+    margin: 10px 0;
+    background: linear-gradient(45deg, #28a745, #34c759);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.menu a:hover {
+    transform: scale(1.03);
+}
+
+/* Status */
+.pending { color: orange; font-weight: bold; }
+.not-issued { color: red; font-weight: bold; }
+
+/* Materials */
+.materials-list {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.materials-list li {
+    background: #e9ecef;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+}
+
+/* Footer */
+.footer-text {
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+    margin: 20px 0;
+}
